@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300"><rect width="920" height="300" fill="white"/>
+<text x="24" y="35" font-family="Arial, sans-serif" font-size="26" fill="#112f46" font-weight="700">Do assay limits change how we rank clearance models?</text>
+<text x="24" y="63" font-family="Arial, sans-serif" font-size="16" fill="#495d70" font-weight="400">Human liver microsomal clearance   /   OpenADMET–ExpansionRx temporal split</text>
+<text x="24" y="108" font-family="Arial, sans-serif" font-size="21" fill="#112f46" font-weight="700">1,010 test reports</text>
+<text x="24" y="140" font-family="Arial, sans-serif" font-size="18" fill="#112f46" font-weight="400">782 exact measurements</text>
+<text x="24" y="169" font-family="Arial, sans-serif" font-size="18" fill="#112f46" font-weight="400">228 reported as inequalities</text>
+<text x="24" y="207" font-family="Arial, sans-serif" font-size="18" fill="#006d68" font-weight="700">8 models · 28 pairs</text>
+<text x="345" y="103" font-family="Arial, sans-serif" font-size="19" fill="#112f46" font-weight="700">Model ordering after including inequalities</text>
+<text x="345" y="135" font-family="Arial, sans-serif" font-size="16" fill="#112f46" font-weight="400">Preserved</text>
+<rect x="460" y="119" width="368" height="20" fill="#087970"/>
+<text x="838" y="135" font-family="Arial, sans-serif" font-size="17" fill="#087970" font-weight="700">16</text>
+<text x="345" y="169" font-family="Arial, sans-serif" font-size="16" fill="#112f46" font-weight="400">Reversed</text>
+<rect x="460" y="153" width="92" height="20" fill="#ae451f"/>
+<text x="562" y="169" font-family="Arial, sans-serif" font-size="17" fill="#ae451f" font-weight="700">4</text>
+<text x="345" y="203" font-family="Arial, sans-serif" font-size="16" fill="#112f46" font-weight="400">Unresolved</text>
+<rect x="460" y="187" width="184" height="20" fill="#647990"/>
+<text x="654" y="203" font-family="Arial, sans-serif" font-size="17" fill="#647990" font-weight="700">8</text>
+<path d="M24 233H896" stroke="#c1d0d6"/>
+<text x="24" y="257" font-family="Arial, sans-serif" font-size="18" fill="#112f46" font-weight="700">All four reversals depended on which chemical clusters were included.</text>
+<text x="24" y="282" font-family="Arial, sans-serif" font-size="14" fill="#495d70" font-weight="400">Pairwise differences in mean absolute error on the log₁₀(1 + clearance) scale. Fixed predictions, equal molecule weights.</text>
+</svg>
