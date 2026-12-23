@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clearance-model-evaluation"
+version = "0.1.0"
+description = "Paired error bounds for microsomal clearance predictions"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "lightgbm==4.7.0",
+  "numpy>=2.0,<3",
+  "scipy>=1.13,<2",
+  "matplotlib>=3.9,<4",
+  "pandas>=2.2,<4",
+  "rdkit==2026.9.1",
+  "scikit-learn>=1.5,<2",
+  "useful-rdkit-utils==2.0.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
