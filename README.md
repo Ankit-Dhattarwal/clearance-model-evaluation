@@ -37,6 +37,14 @@ Negative values favor the candidate. The first row was the primary comparison. T
 
 Diamonds show exact reports alone. Green segments cover the possible paired differences after adding inequality reports. They describe uncertainty about the measurements, not statistical confidence intervals.
 
+## External validation
+
+The same human models were evaluated on **4,970 ChEMBL compounds** spanning **2,760 Murcko scaffolds** absent from ExpansionRx. The L1 minus L2 mean absolute error range stayed negative (−0.03483 to −0.02186). None of the 28 external MAE comparisons reversed after adding inequalities. The four original reversals were specific to that sample.
+
+Of 100 paired scaffold refits with test resampling, 94 favored L1 externally and 6 were unresolved. The percentile envelope included zero. Under a loss that penalizes underprediction three times as heavily as overprediction, L2 led for the fixed external predictions. These analyses describe ranking sensitivity across heterogeneous laboratory protocols.
+
+[External data, attribution and reproduction](validation/README.md) · [Four loss functions](validation/tables/bounds.csv) · [Refit summaries](validation/tables/uncertainty.csv)
+
 ## How it works
 
 Suppose two models predict **6** and **9**, and the lab reports **less than 4.5**. For every possible clearance below that limit, the first prediction has exactly three units less absolute error. We can score the difference even though neither individual error is known. If the predictions were 1 and 3, the same report would leave the winner uncertain.
