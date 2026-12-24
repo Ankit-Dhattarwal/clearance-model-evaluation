@@ -41,9 +41,19 @@ Diamonds show exact reports alone. Green segments cover the possible paired diff
 
 The same human models were evaluated on **4,970 ChEMBL compounds** spanning **2,760 Murcko scaffolds** absent from ExpansionRx. The L1 minus L2 mean absolute error range stayed negative (−0.03483 to −0.02186). None of the 28 external MAE comparisons reversed after adding inequalities. The four original reversals were specific to that sample.
 
-Of 100 paired scaffold refits with test resampling, 94 favored L1 externally and 6 were unresolved. The percentile envelope included zero. Under a loss that penalizes underprediction three times as heavily as overprediction, L2 led for the fixed external predictions. These analyses describe ranking sensitivity across heterogeneous laboratory protocols.
+Across **1,000 paired scaffold refits** with test resampling, L1 led in 637 draws on ExpansionRx and 962 draws externally. The external panel had 0 L2 wins and 38 unresolved draws. With predictions fixed, approximate simultaneous bands distinguished 4 of 28 model pairs externally and none on ExpansionRx. These two checks capture different sources of uncertainty.
+
+Under a loss that penalizes underprediction three times as heavily as overprediction, L2 led for the fixed external predictions. These analyses describe ranking sensitivity across heterogeneous laboratory protocols.
 
 [External data, attribution and reproduction](validation/README.md) · [Four loss functions](validation/tables/bounds.csv) · [Refit summaries](validation/tables/uncertainty.csv)
+
+## Which compounds would be worth measuring again?
+
+If about 10% of inequality reports could be resolved exactly, selecting compounds by their contribution to mean paired uncertainty would remove **54.7%** of that width on ExpansionRx and **46.9%** on ChEMBL. A simpler rule based on the range of predictions clipped to the assay interval came within one percentage point. These are simulated gains in interval width, not accuracy improvements.
+
+If repeat measurements can still return inequalities, the priority changes. With a hypothetical twofold range improvement and equal costs, optimizing worst-case reduction removed at least 39.6% and 31.2% respectively under the assumed instrument model.
+
+[View the follow-up design, comparisons and reproduction commands](followup/README.md)
 
 ## How it works
 
