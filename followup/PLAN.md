@@ -1,0 +1,11 @@
+# Follow-up design, 24 December 2026
+
+Exploratory extension after reviewing v2.1 results. No prospective registration or new test cohort. Retain both primary HLM panels. Lock these choices before calculating the new results.
+
+1. Extend training scaffold resampling to 1,000 paired L1/L2 refits, keeping the first 100 seeds. Report both fixed and independently resampled scaffold panels. Give Monte Carlo uncertainty of simulated ordering frequencies separately from sampling uncertainty. No stopping by outcome.
+2. For fixed models estimate simultaneous 95% bands across both MAE endpoints of all 28 pairs on both panels via 10,000 Gaussian cluster multiplier draws. Use scaffold groups and, as a separate sensitivity, external source documents. Report how many orderings survive, including the primary pair. Do not pool these estimates with refit envelopes.
+3. Ask which censored compounds would most reduce the average identification width across 28 MAE comparisons if an exact result could be obtained at equal cost. Compare sorting by summed width, random selection in expectation and largest prediction range at budgets 1%, 5%, 10% (primary), 20% rounded upward among all censored reports. Report how many contribute any width. Under 20% tail masking on each side of exact measurements, check 10% against 2,000 random subsets on width and number resolved. No claim of optimizing sign decisions. Report both panels even if effects differ. No laboratory validation.
+
+Post hoc comparator, added after observing the raw-range results. Project all predictions into each reported interval and rank by projected maximum minus minimum. This uses the limits but ignores the distribution of intermediate model predictions. Also verify the exact projected-distance identity against the independent endpoint implementation.
+
+Additional post hoc sensitivity before computing limited-range results. At a 10% budget, a repeat either returns an exact value or a tighter limit in the same direction. On the raw scale divide a left limit by r or multiply a right limit by r, for r = 1.25, 1.5, 2, 4. Compare guaranteed reduction from ranking by the decrease in row width with random allocation, prediction spread and ranking assuming exact repeats. This is a hypothetical instrument model.
