@@ -1,0 +1,9 @@
+# Follow-up analysis plan · 24 December 2026
+
+Recorded after checking schema and approximate counts, before external predictions. This local plan is not a preregistration. No selection by effect sign.
+
+1. Use ChEMBL 36 via CensorADMET, human liver microsomal clearance by description, one lowest activity ID per parent after dropping ExpansionRx parents. Require a nonempty Murcko scaffold unseen anywhere in ExpansionRx for the primary external comparison. Report the wider parent-disjoint sample too. Apply the eight original HLM fits without external tuning. Primary contrast is exact L1 minus exact L2, log10(1+x). All 28 pairs descriptive. Show full MAE intervals, not just reversals.
+2. Extend to convex residual losses with bounded slopes. Use Huber (delta 0.3), pinball (0.25 and 0.75) and absolute loss. Mask lower and upper 20% tails of exact external labels for a controlled recovery check. Report every contrast, including unresolved ones. Recovery is a mathematical check, not independent evidence of model superiority.
+3. For original HLM and external unseen scaffolds, repeat the primary comparison with 100 training scaffold bootstrap refits and independent test scaffold draws. Compare fixed-test with joint variation. Separately vary 10 seeds using 80% feature subsampling because the original deterministic recipe has little seed variation. Report descriptive percentile envelopes and equal-scaffold weights. Test robustness to source documents externally. Do not interpret repeated fits as independent experiments. Report adverse and null outcomes.
+
+Before looking at predictions, the most frequent assay descriptions showed unbound and apparent variants. Add an exploratory narrow check on exactly 'Intrinsic clearance in human liver microsomes' (case insensitive). This cannot exclude all protocol heterogeneity. Structural independence means disjoint parent connectivity and exact nonchiral Murcko scaffold, not absence of similar neighbours.
